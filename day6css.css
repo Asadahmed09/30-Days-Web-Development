@@ -1,0 +1,32 @@
+#maintopic{
+  color: blue;
+}
+* {
+  text-align: center;
+}
+h1 , h3 , h5{
+  font-family: georgia;
+}
+div input , div button{
+  background-color: purple;
+  color : azure;
+  
+}
+div input:hover , div button:hover{
+  background-color: rgb(245, 255, 48);
+  color : rgb(10, 0, 146);
+}
+p:nth-of-type(2n+1){
+  color: yellow;
+}
+h1::first-letter{
+  color: red;
+}
+input:checked+label{
+  color: darkgreen;
+  font-weight: bold;
+}
+* ::selection{
+  background-color: rgb(0, 0, 0);
+  color: white;
+}

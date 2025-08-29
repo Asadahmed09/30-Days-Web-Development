@@ -1,0 +1,45 @@
+h1{
+  text-align: center;
+  font-family: georgia;
+  
+  color: white  ;
+}
+p{
+  font-size: 1em;
+}
+.upper{
+  height: 100%;
+  width: 40%;
+  background-color: lightgray;
+  border: 5px solid rgb(73, 60, 253);
+  margin: 0px 10px 20px;
+  border-left-color: rgb(255, 51, 0);
+  border-bottom-color: rgb(255, 51, 0);
+  border-top-right-radius: 15px;
+  border-bottom-left-radius: 15px;
+  padding: 0px 10px;
+}
+body{
+  background-color: black;
+}
+#outerdiv{
+  height: 200px;
+  width: 70px;
+  border: 2px solid white;
+}
+.inner{
+  height: 50px;
+  width: 50px;
+  border: 2px solid white;
+  border-radius: 50%;
+  margin: 10px;
+}
+#red{
+  background-color: red;
+}
+#yellow{
+  background-color: yellow;
+}
+#green{
+  background-color: green;
+}

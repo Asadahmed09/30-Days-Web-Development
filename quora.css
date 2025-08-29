@@ -1,0 +1,58 @@
+h1{
+  color: maroon;
+}
+h1::first-letter{
+  color: rgb(49, 49, 49);
+}
+.upvote{
+  background-color: green;
+  color: white;
+}
+#login , #signup{
+  background-color: rgb(21, 134, 255);
+  color: white;
+  border-radius: 5px;
+  padding: 5px;
+}
+/* descendent selector */
+p a{
+  text-decoration: none;
+  background-color: rgb(108, 0, 0);
+  color: white;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode';
+  padding: 3px;
+  border-radius: 5px;
+}
+/* adjacent selector / sibling combinator */
+hr + #myid{
+  background-color: rgb(127, 0, 0);
+}
+#myid p{
+  color: white;
+}
+hr + div{
+  color: rgb(156, 203, 205);
+}
+section p , section h3{
+  color: rgb(107, 0, 0);
+}
+div  input{
+  background-color: rgb(255, 249, 255);
+}
+button:hover{
+  background-color: palevioletred;
+  color: white;
+}
+button:active{
+  background-color: black;
+  color: white;
+}
+input:hover + label{
+  color: red;
+  font-weight: bold;
+}
+::selection{
+  background-color: rgb(226, 255, 196);
+}
+
+

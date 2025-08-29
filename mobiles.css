@@ -1,0 +1,13 @@
+img{
+  width: 100px;
+  height: 100px;
+  display: inline;
+}
+header{
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: black;
+}
+a{
+  text-decoration: none;
+}

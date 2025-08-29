@@ -1,0 +1,91 @@
+header h1 {
+	text-align: center;
+	font-family: "Jersey 10";
+	font-weight: 400;
+	font-size: 40px;
+	font-style: normal;
+	color: white;
+}
+.Container {
+	height: 300px;
+	width: 300px;
+	border: 2px unset black;
+	border-radius: 5px;
+	margin: 10% auto;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	animation: ChangeColor 2s 0s ease-in-out infinite alternate;
+}
+.main {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+}
+.main div {
+	margin: 10px;
+}
+div input {
+	font-family: "Anton SC", sans-serif;
+	font-weight: 400;
+	font-style: normal;
+	padding: 5px;
+	width: 200px;
+	border: 1px solid black;
+	border-radius: 5px;
+	box-shadow: 3px 3px 10px rgba(51, 52, 49, 0.336);
+	text-align: center;
+	transition: 1s;
+}
+.main button {
+	font-family: "Anton SC", sans-serif;
+	font-weight: 400;
+	font-style: normal;
+	margin: 10px;
+	height: 30px;
+	width: 215px;
+	border-radius: 5px;
+	border: 1px solid black;
+	box-shadow: 3px 3px 10px rgba(57, 57, 59, 0.322);
+	transition: 1s;
+}
+@keyframes ChangeColor {
+	0% {
+		background-color: rgba(57, 57, 57, 0.11);
+	}
+	20% {
+		background-color: rgba(82, 82, 82, 0.274);
+	}
+	40% {
+		background-color: rgba(222, 179, 135, 0.256);
+	}
+	60% {
+		background-color: rgba(179, 178, 178, 0.151);
+	}
+	80% {
+		background-color: rgba(255, 255, 255, 0.148);
+	}
+	100% {
+		background-color: rgba(170, 135, 222, 0.221);
+	}
+}
+body {
+	background-color: rgb(116, 183, 183);
+}
+button:hover {
+	width: 250px;
+	height: 40px;
+	background-color: lightslategrey;
+}
+input:hover {
+	width: 220px;
+	height: 20px;
+	background-color: lightslategrey;
+}
+@media (max-width:358px){
+	.Container{
+		width: 250px;
+		height: 250px;
+	}
+}

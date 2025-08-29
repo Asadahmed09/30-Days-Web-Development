@@ -1,0 +1,13 @@
+body{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: linear-gradient(to top,blue 10%,orange 20%,red 40%);
+}
+input{
+  margin-bottom: 10px;
+}
+button{
+  margin-bottom: 10px;
+}

@@ -1,0 +1,50 @@
+/* body{
+  display: flex;
+  flex-direction: column;
+  align-items:center;
+  background-color: paleturquoise;
+}
+img{
+ width: 100%;
+}
+.green{
+  height: 200px;
+  width: 200px;
+  background-color: blue;
+}
+/* .old-imgs{ */
+  /* display: flex;
+  flex-direction: row;
+  width: 90%;
+  justify-content: space-evenly;
+}
+.old-imgs div{
+  height: 150px;
+  width: 150px;
+  overflow: hidden;
+} 
+.old-imgs div img{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+} */ 
+ body{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+ }
+ .container{
+  height: 300px;
+  width: 600px;
+  border: 2px solid black;
+  border-radius: 10px;
+  margin: 10px 0px;
+  padding: 10px;
+  text-align: center;
+ }
+ button{
+  color: grey;
+  padding: 5px 10px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: large;
+ }

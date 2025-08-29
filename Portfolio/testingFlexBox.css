@@ -1,0 +1,14 @@
+
+body{
+  border: 3px solid black;
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+.box{
+  height: 100px;
+  width: 100px;
+  background-color: palevioletred;
+  border: 2px solid black;
+}

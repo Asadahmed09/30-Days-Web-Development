@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>forms</title>
+	</head>
+	<body>
+		<form action="/action">
+			<label for="username">username : </label>
+			<input type="text" id="username" placeholder="username" name="username" />
+			<label for="password">password : </label>
+			<input type="password" id="password" placeholder="Password" name="password" />
+			<button type="submit">Submit</button>
+		</form>
+		<hr />
+		<form action="https://www.youtube.com/results">
+			<input type="text" placeholder="search on youtube" name="search_query" />
+			<button type="submit">Search</button>
+		</form>
+		<hr />
+		<form action="https://www.google.com/search">
+			<input type="text" placeholder="search on google" name="q" />
+			<button type="submit">Search</button>
+		</form>
+		<hr />
+		<form action="server/">
+			<label for="name">Are you Asad Ahmed : </label>
+			<input type="checkbox" id="name" name="username" />
+			<button type="submit">Submit</button>
+		</form>
+		<hr />
+		<form action="https://www.google.com/search">
+			<label for="apple">apple</label>
+			<input type="radio" id="apple" name="q" value="Apple" />
+			<label for="banana">Banana</label>
+			<input type="radio" id="banana" name="q" value="banana" />
+			<label for="mango">mango</label>
+			<input type="radio" id="mango" name="q" value="mango" />
+			<button type="submit">submit</button>
+		</form>
+		<hr />
+		<!-- Dropdown select using input , we used select buttons and inserted values in it and user can choose any of the following by using option -->
+		<form action="">
+			<select name="city" id="city">
+				<option value="">Select your city -</option>
+				<option value="Karachi">Karachi</option>
+				<option value="Lahore">Lahore</option>
+				<option value="Islamabad">Islamabad</option>
+			</select>
+			<button type="submit">Submit</button>
+		</form>
+		<hr />
+		<!-- age checker -->
+		<form action="server">
+			<label for="age">Select your age</label>
+			<input type="range" id="age" name="age" min="0" max="20" />
+			<button type="submit">submit</button>
+		</form>
+		<form action="server">
+			<label for="feedback">Your Feedback would be valuable for us : </label>
+			<textarea
+				name="feedback"
+				id="feedback"
+				placeholder="Insert your feedback here"
+        rows="1"
+			></textarea>
+			<button type="submit">Submit</button>
+		</form>
+	</body>
+</html>

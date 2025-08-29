@@ -1,0 +1,13 @@
+h1{
+  color: rgb(96, 96, 255);
+}
+body{
+  font-family: courier new;
+}
+span button{
+  background-color: lightblue;
+}
+input + button {
+  background-color: black;
+  color: white;
+}
